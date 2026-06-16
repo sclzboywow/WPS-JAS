@@ -1,0 +1,154 @@
+{
+  "items": [
+    {
+      "code": "GB/T 1.1-2020",
+      "name": "标准化工作导则 第1部分：标准化文件的结构和起草规则",
+      "summary": "规定了标准化文件的结构、要素编写和格式要求，适用于国家标准、行业标准等的起草。",
+      "url": "https://openstd.samr.gov.cn/"
+    },
+    {
+      "code": "GB/T 7714-2015",
+      "name": "信息与文献 参考文献著录规则",
+      "summary": "规定了参考文献的著录项目、著录格式及标注方法，适用于各类文献引用。",
+      "url": "https://openstd.samr.gov.cn/"
+    },
+    {
+      "code": "GB/T 15834-2011",
+      "name": "标点符号用法",
+      "summary": "规定了中文标点符号的名称、形式和用法，适用于中文书面语。",
+      "url": "https://openstd.samr.gov.cn/"
+    },
+    {
+      "code": "GB/T 15835-2011",
+      "name": "出版物上数字用法",
+      "summary": "规定了出版物上数字使用的原则、形式和用法。",
+      "url": "https://openstd.samr.gov.cn/"
+    },
+    {
+      "code": "GB/T 9704-2012",
+      "name": "党政机关公文格式",
+      "summary": "规定了党政机关公文通用的纸张要求、排版和印制装订要求、公文格式各要素的编排规则。",
+      "url": "https://openstd.samr.gov.cn/"
+    },
+    {
+      "code": "GB/T 16159-2012",
+      "name": "汉语拼音正词法基本规则",
+      "summary": "规定了用汉语拼音拼写现代汉语的规则。",
+      "url": "https://openstd.samr.gov.cn/"
+    },
+    {
+      "code": "GB 18030-2022",
+      "name": "信息技术 中文编码字符集",
+      "summary": "规定了信息技术产品中使用的汉字及其他图形文字字符的编码要求。",
+      "url": "https://openstd.samr.gov.cn/"
+    },
+    {
+      "code": "GB/T 22239-2019",
+      "name": "信息安全技术 网络安全等级保护基本要求",
+      "summary": "规定了网络安全等级保护的基本要求，适用于网络运营者开展等级保护工作。",
+      "url": "https://openstd.samr.gov.cn/"
+    },
+    {
+      "code": "GB/T 35273-2020",
+      "name": "信息安全技术 个人信息安全规范",
+      "summary": "规定了个人信息收集、存储、使用、共享等活动的安全要求。",
+      "url": "https://openstd.samr.gov.cn/"
+    },
+    {
+      "code": "GB/T 19001-2016",
+      "name": "质量管理体系 要求",
+      "summary": "规定了质量管理体系要求，适用于需要证实其有能力稳定提供满足要求产品的组织。",
+      "url": "https://openstd.samr.gov.cn/"
+    },
+    {
+      "code": "GB/T 24001-2016",
+      "name": "环境管理体系 要求及使用指南",
+      "summary": "规定了环境管理体系的要求，帮助组织提升环境绩效。",
+      "url": "https://openstd.samr.gov.cn/"
+    },
+    {
+      "code": "GB/T 45001-2020",
+      "name": "职业健康安全管理体系 要求及使用指南",
+      "summary": "规定了职业健康安全管理体系的要求与实施指南。",
+      "url": "https://openstd.samr.gov.cn/"
+    },
+    {
+      "code": "GB 50016-2014",
+      "name": "建筑设计防火规范（2018年版）",
+      "summary": "规定了建筑防火设计的基本要求，适用于新建、扩建和改建建筑。",
+      "url": "https://openstd.samr.gov.cn/"
+    },
+    {
+      "code": "GB 50300-2013",
+      "name": "建筑工程施工质量验收统一标准",
+      "summary": "规定了建筑工程各专业验收统一标准及基本规定。",
+      "url": "https://openstd.samr.gov.cn/"
+    },
+    {
+      "code": "GB/T 50319-2013",
+      "name": "建设工程监理规范",
+      "summary": "规定了建设工程监理工作的基本要求和程序。",
+      "url": "https://openstd.samr.gov.cn/"
+    },
+    {
+      "code": "GB/T 50500-2013",
+      "name": "建设工程工程量清单计价规范",
+      "summary": "规定了建设工程工程量清单编制和计价方法。",
+      "url": "https://openstd.samr.gov.cn/"
+    },
+    {
+      "code": "GB/T 14885-2010",
+      "name": "固定资产等资产基础分类与代码",
+      "summary": "规定了固定资产等资产的基础分类与代码结构。",
+      "url": "https://openstd.samr.gov.cn/"
+    },
+    {
+      "code": "GB/T 4754-2017",
+      "name": "国民经济行业分类",
+      "summary": "规定了国民经济行业分类的原则、编码方法和类别。",
+      "url": "https://openstd.samr.gov.cn/"
+    },
+    {
+      "code": "GB/T 2260-2007",
+      "name": "中华人民共和国行政区划代码",
+      "summary": "规定了县级及以上行政区划的数字代码和字母代码。",
+      "url": "https://openstd.samr.gov.cn/"
+    },
+    {
+      "code": "GB/T 2261.1-2003",
+      "name": "个人基本信息分类与代码 第1部分：人的性别代码",
+      "summary": "规定了人的性别代码，适用于个人信息处理。",
+      "url": "https://openstd.samr.gov.cn/"
+    },
+    {
+      "code": "GB/T 10114-2009",
+      "name": "县级以下行政区划代码编制规则",
+      "summary": "规定了县级以下行政区划代码的编制规则。",
+      "url": "https://openstd.samr.gov.cn/"
+    },
+    {
+      "code": "GB/T 12406-2008",
+      "name": "表示货币和资金的代码",
+      "summary": "规定了货币和资金的字母代码与数字代码。",
+      "url": "https://openstd.samr.gov.cn/"
+    },
+    {
+      "code": "GB/T 2659-2000",
+      "name": "世界各国和地区名称代码",
+      "summary": "规定了世界各国和地区的名称代码。",
+      "url": "https://openstd.samr.gov.cn/"
+    },
+    {
+      "code": "GB/T 7408-2005",
+      "name": "数据元和交换格式 信息交换 日期和时间表示法",
+      "summary": "规定了日期和时间的表示法，适用于信息交换。",
+      "url": "https://openstd.samr.gov.cn/"
+    },
+    {
+      "code": "GB/T 13745-2009",
+      "name": "学科分类与代码",
+      "summary": "规定了学科分类原则、编码方法和学科类目。",
+      "url": "https://openstd.samr.gov.cn/"
+    }
+  ]
+}

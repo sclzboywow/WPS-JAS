@@ -1,0 +1,55 @@
+<customUI xmlns="http://schemas.microsoft.com/office/2006/01/customui" onLoad="OnAddinLoad">
+    <ribbon startFromScratch="false">
+        <tabs>
+            <tab id="wpsJasTab" label="文档效率">
+                <!-- 排版：模块1 文本清洗 + 模块2 模板版式 + 模块6 表格 -->
+                <group id="grpLayout" label="排版">
+                    <button id="btnTextClean" label="文本清理" onAction="OnAction" getImage="GetImage" size="normal"/>
+                    <button id="btnPunctuation" label="标点统一" onAction="OnAction" getImage="GetImage" size="normal"/>
+                    <button id="btnHeadingFix" label="标题修正" onAction="OnAction" getImage="GetImage" size="normal"/>
+                    <button id="btnLayoutAssistant" label="版式助手" onAction="OnAction" getImage="GetImage" size="normal"/>
+                    <button id="btnSceneTemplate" label="场景模板" onAction="OnAction" getImage="GetImage" size="normal"/>
+                    <button id="btnTableFormat" label="表格整理" onAction="OnAction" getImage="GetImage" size="normal"/>
+                </group>
+                <!-- 结构：模块3 -->
+                <group id="grpStructure" label="结构">
+                    <button id="btnInsertTOC" label="生成目录" onAction="OnAction" getImage="GetImage" size="normal"/>
+                    <button id="btnUpdateTOC" label="全部更新" onAction="OnAction" getImage="GetImage" size="normal"/>
+                    <button id="btnUpdateTOCPages" label="更新页码" onAction="OnAction" getImage="GetImage" size="normal"/>
+                    <button id="btnPageWizard" label="页码向导" onAction="OnAction" getImage="GetImage" size="normal"/>
+                    <button id="btnStructureDiag" label="结构诊断" onAction="OnAction" getImage="GetImage" size="normal"/>
+                </group>
+                <!-- 审阅：模块4 -->
+                <group id="grpReview" label="审阅">
+                    <button id="btnTrackChanges" label="修订模式" onAction="OnAction" getLabel="OnGetLabel" getImage="GetImage" size="normal"/>
+                    <button id="btnAcceptAll" label="接受全部" onAction="OnAction" getImage="GetImage" size="normal"/>
+                    <button id="btnRejectAll" label="拒绝全部" onAction="OnAction" getImage="GetImage" size="normal"/>
+                    <button id="btnCompare" label="文档对比" onAction="OnAction" getImage="GetImage" size="normal"/>
+                    <button id="btnCommentTemplate" label="批注模板" onAction="OnAction" getImage="GetImage" size="normal"/>
+                </group>
+                <!-- 生成：模块5 -->
+                <group id="grpGenerate" label="生成">
+                    <button id="btnTemplateContract" label="合同生成" onAction="OnAction" getImage="GetImage" size="normal"/>
+                    <button id="btnTemplateMinutes" label="纪要生成" onAction="OnAction" getImage="GetImage" size="normal"/>
+                </group>
+                <!-- 资料：模块5 资料子能力 -->
+                <group id="grpMaterial" label="资料">
+                    <button id="btnStandards" label="标准依据" onAction="OnAction" getImage="GetImage" size="large"/>
+                </group>
+                <!-- 导出：模块8 -->
+                <group id="grpExport" label="导出">
+                    <button id="btnExportPDF" label="导出PDF" onAction="OnAction" getImage="GetImage" size="large"/>
+                </group>
+                <!-- AI：模块7 -->
+                <group id="grpAi" label="AI">
+                    <button id="btnConsistencyCheck" label="一致性检查" onAction="OnAction" getImage="GetImage" size="normal"/>
+                    <button id="btnAiPolish" label="AI润色" onAction="OnAction" getImage="GetImage" size="normal"/>
+                </group>
+                <!-- 设置：模块8 -->
+                <group id="grpSettings" label="设置">
+                    <button id="btnSettings" label="设置中心" onAction="OnAction" getImage="GetImage" size="normal"/>
+                </group>
+            </tab>
+        </tabs>
+    </ribbon>
+</customUI>

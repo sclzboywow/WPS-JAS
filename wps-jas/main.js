@@ -1,0 +1,19 @@
+// WPS-JAS 入口：由 WPS 自动生成的 index.html 引入
+document.write("<script language='javascript' src='js/util.js'></script>");
+document.write("<script language='javascript' src='js/core/logger.js'></script>");
+document.write("<script language='javascript' src='js/core/settings.js'></script>");
+document.write("<script language='javascript' src='js/core/wps-api.js'></script>");
+document.write("<script language='javascript' src='js/core/ui-helper.js'></script>");
+// 八大业务模块（对齐 deep-research-report）
+document.write("<script language='javascript' src='js/modules/text-replace.js'></script>");
+document.write("<script language='javascript' src='js/modules/template-layout.js'></script>");
+document.write("<script language='javascript' src='js/modules/toc-structure.js'></script>");
+document.write("<script language='javascript' src='js/modules/review-merge.js'></script>");
+document.write("<script language='javascript' src='js/modules/doc-generate.js'></script>");
+document.write("<script language='javascript' src='js/modules/material-insert.js'></script>");
+document.write("<script language='javascript' src='js/modules/table-image.js'></script>");
+document.write("<script language='javascript' src='js/modules/ai-writing.js'></script>");
+document.write("<script language='javascript' src='js/modules/export-settings.js'></script>");
+document.write("<script language='javascript' src='js/modules/registry.js'></script>");
+document.write("<script language='javascript' src='js/smoke-test.js'></script>");
+document.write("<script language='javascript' src='js/ribbon.js'></script>");

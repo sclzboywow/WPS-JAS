@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8">
+    <title>页码向导</title>
+    <style>
+        body { font-family: "Microsoft YaHei", sans-serif; font-size: 13px; padding: 12px; margin: 0; }
+        h2 { font-size: 15px; margin: 0 0 12px; }
+        .step { margin-bottom: 12px; }
+        label { display: block; margin: 6px 0 4px; }
+        input, select { width: 100%; padding: 6px; box-sizing: border-box; }
+        .btn { padding: 8px 14px; background: #3182ce; color: #fff; border: none; border-radius: 4px; cursor: pointer; }
+        .btn-secondary { background: #718096; }
+        .row { display: flex; gap: 8px; margin-top: 12px; }
+        .hidden { display: none; }
+        .hint { color: #666; font-size: 12px; }
+    </style>
+</head>
+<body>
+    <h2>页码向导</h2>
+    <div id="step-1" class="step">
+        <p><strong>步骤 1/4：</strong>封面设置</p>
+        <label><input type="checkbox" id="coverNoNumber" checked> 封面不显示页码</label>
+        <p class="hint">适用于报告、论文等带封面文档</p>
+    </div>
+    <div id="step-2" class="step hidden">
+        <p><strong>步骤 2/4：</strong>起始页码</p>
+        <label>从第几节开始编号</label>
+        <input type="number" id="startSection" value="2" min="1">
+        <label>起始页码数字</label>
+        <input type="number" id="startNumber" value="1" min="0">
+    </div>
+    <div id="step-3" class="step hidden">
+        <p><strong>步骤 3/4：</strong>页码格式</p>
+        <label>编号格式</label>
+        <select id="numberFormat">
+            <option value="0">1, 2, 3</option>
+            <option value="1">-1-, -2-, -3-</option>
+            <option value="2">i, ii, iii</option>
+        </select>
+    </div>
+    <div id="step-4" class="step hidden">
+        <p><strong>步骤 4/4：</strong>确认应用</p>
+        <p class="hint">将在页脚插入页码。若效果不理想，可在 WPS 页眉页脚中微调。</p>
+    </div>
+    <div class="row">
+        <button class="btn btn-secondary" id="btn-prev">上一步</button>
+        <button class="btn" id="btn-next">下一步</button>
+        <button class="btn hidden" id="btn-apply">应用</button>
+    </div>
+
+    <script src="../js/util.js"></script>
+    <script src="../js/core/logger.js"></script>
+    <script src="../js/core/wps-api.js"></script>
+    <script src="../js/modules/toc-structure.js"></script>
+    <script src="../ui/dialog.js"></script>
+    <script src="../.debugTemp/wpsjsrpcsdk.js"></script>
+</body>
+</html>

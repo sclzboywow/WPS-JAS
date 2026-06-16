@@ -1,0 +1,26 @@
+{
+  "name": "wps-jas",
+  "version": "1.0.0",
+  "description": "WPS 文字文档效率工具箱 - 排版、结构、审阅、模板、导出",
+  "scripts": {
+    "dev": "wpsjs debug",
+    "build": "vite build",
+    "publish": "wpsjs publish",
+    "test:wps": "node scripts/run-wps-smoke.js",
+    "test:wps:invoke": "node scripts/invoke-smoke.js"
+  },
+  "addonType": "wps",
+  "keywords": [
+    "wps",
+    "addon",
+    "writer",
+    "document"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "vite": "^5.4.11",
+    "wps-jsapi": "^1.0.5",
+    "wpsjs": "^2.2.3"
+  }
+}

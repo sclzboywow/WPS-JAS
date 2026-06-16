@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8">
+    <title>WPS-JAS 冒烟测试</title>
+    <style>
+        body { font-family: "Microsoft YaHei", sans-serif; padding: 16px; max-width: 720px; }
+        h1 { font-size: 18px; }
+        button { padding: 8px 16px; background: #3182ce; color: #fff; border: none; border-radius: 4px; cursor: pointer; }
+        pre { background: #f6f8fa; padding: 12px; border-radius: 6px; white-space: pre-wrap; }
+        .pass { color: #276749; }
+        .fail { color: #c53030; }
+    </style>
+    <script src="../node_modules/wpsjs-rpc-sdk-new/wpsjsrpcsdk.js"></script>
+</head>
+<body>
+    <h1>WPS-JAS 真实环境冒烟测试</h1>
+    <p>通过 WpsInvoke 调用已加载的 <strong>wps-jas</strong> 加载项，在 WPS 文字内执行 API 测试。</p>
+    <button id="btn-run">运行测试</button>
+    <button id="btn-check">检查 WPS 是否运行</button>
+    <pre id="out">等待操作…</pre>
+    <script>
+        var proj = { type: "wps", name: "wps-jas" };
+        var out = document.getElementById("out");
+
+        function log(msg) { out.textContent = msg; }
+
+        document.getElementById("btn-check").onclick = function () {
+            WpsInvoke.IsClientRunning(WpsInvoke.ClientType.wps, function (r) {
+                log(JSON.stringify(r, null, 2));
+            });
+        };
+
+        document.getElementById("btn-run").onclick = function () {
+            log("正在调用 WPS…");
+            WpsInvoke.InvokeAsHttp(
+                proj.type,
+                proj.name,
+                "WpsJasSmokeRun",
+                JSON.stringify({ suite: "all" }),
+                function (result) {
+                    if (result.status !== 0) {
+                        log("调用失败:\n" + JSON.stringify(result, null, 2));
+                        return;
+                    }
+                    try {
+                        var data = JSON.parse(result.response);
+                        var lines = [
+                            "通过: " + data.passed + "/" + data.total,
+                            "WPS: " + data.wpsVersion,
+                            "插件: " + data.pluginVersion,
+                            ""
+                        ];
+                        (data.results || []).forEach(function (r) {
+                            lines.push((r.pass ? "[PASS] " : "[FAIL] ") + r.name + " — " + r.detail);
+                        });
+                        log(lines.join("\n"));
+                    } catch (e) {
+                        log("响应:\n" + result.response);
+                    }
+                },
+                true
+            );
+        };
+    </script>
+</body>
+</html>

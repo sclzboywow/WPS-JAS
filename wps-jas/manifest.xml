@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<JsPlugin>
+  <ApiVersion>1.0.0</ApiVersion>
+  <Name>wps-jas</Name>
+  <Description>WPS 文字文档效率工具箱</Description>
+</JsPlugin>

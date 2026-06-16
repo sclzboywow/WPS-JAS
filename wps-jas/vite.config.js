@@ -1,0 +1,30 @@
+import { fileURLToPath, URL } from 'node:url'
+
+import { defineConfig } from 'vite'
+import { copyFile } from "wpsjs/vite_plugins"
+
+// https://vitejs.dev/config/
+export default defineConfig({
+    base: './',
+    build: {
+        outDir: 'wps-addon-build',
+        emptyOutDir: true
+    },
+    plugins: [
+        copyFile({ src: 'manifest.xml', dest: 'manifest.xml', }),
+        copyFile({ src: 'js', dest: 'js', }),
+        copyFile({ src: 'images', dest: 'images', }),
+        copyFile({ src: 'ui', dest: 'ui', }),
+        copyFile({ src: 'content', dest: 'content', }),
+        copyFile({ src: 'main.js', dest: 'main.js', }),
+        copyFile({ src: 'ribbon.xml', dest: 'ribbon.xml', }),
+    ],
+    resolve: {
+        alias: {
+            '@': fileURLToPath(new URL('./src', import.meta.url))
+        }
+    },
+    server: {
+        host: '0.0.0.0'
+    }
+})

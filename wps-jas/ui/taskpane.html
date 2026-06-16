@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8">
+    <title>WPS-JAS 任务窗格</title>
+    <style>
+        * { box-sizing: border-box; }
+        body { font-family: "Microsoft YaHei", sans-serif; font-size: 13px; margin: 0; padding: 10px; color: #333; }
+        h2 { font-size: 15px; margin: 0 0 10px; border-bottom: 1px solid #e0e0e0; padding-bottom: 6px; }
+        .section { margin-bottom: 14px; }
+        label { display: block; margin: 6px 0 4px; }
+        input[type="text"], input[type="number"], select, textarea {
+            width: 100%; padding: 6px 8px; border: 1px solid #ccc; border-radius: 4px;
+        }
+        textarea { min-height: 60px; resize: vertical; }
+        .row { display: flex; gap: 8px; flex-wrap: wrap; }
+        .btn {
+            padding: 6px 12px; border: 1px solid #2b6cb0; background: #3182ce; color: #fff;
+            border-radius: 4px; cursor: pointer; font-size: 12px;
+        }
+        .btn-secondary { background: #fff; color: #3182ce; }
+        .btn-danger { background: #c53030; border-color: #c53030; }
+        .btn + .btn { margin-left: 0; }
+        .hint { color: #666; font-size: 12px; margin-top: 4px; }
+        .issue-list, .heading-list, .standards-list { list-style: none; padding: 0; margin: 0; }
+        .issue-list li, .heading-list li, .standards-list li {
+            padding: 8px; border: 1px solid #eee; margin-bottom: 6px; border-radius: 4px;
+        }
+        .issue-list li:hover, .standards-list li:hover { background: #f7fafc; }
+        .tag { display: inline-block; background: #edf2f7; padding: 2px 6px; border-radius: 3px; font-size: 11px; }
+        .preview-box { background: #f8f9fa; padding: 8px; border-radius: 4px; font-size: 12px; }
+        .hidden { display: none; }
+        .form-grid label { font-weight: normal; }
+        .checkbox-line { display: flex; align-items: center; gap: 6px; margin: 4px 0; }
+        .checkbox-line input { width: auto; }
+    </style>
+</head>
+<body>
+    <div id="app">
+        <h2 id="pane-title">WPS-JAS</h2>
+        <div id="pane-body"></div>
+    </div>
+
+    <script src="../js/util.js"></script>
+    <script src="../js/core/logger.js"></script>
+    <script src="../js/core/settings.js"></script>
+    <script src="../js/core/wps-api.js"></script>
+    <script src="../js/core/ui-helper.js"></script>
+    <script src="../js/modules/text-replace.js"></script>
+    <script src="../js/modules/template-layout.js"></script>
+    <script src="../js/modules/toc-structure.js"></script>
+    <script src="../js/modules/review-merge.js"></script>
+    <script src="../js/modules/doc-generate.js"></script>
+    <script src="../js/modules/material-insert.js"></script>
+    <script src="../js/modules/table-image.js"></script>
+    <script src="../js/modules/ai-writing.js"></script>
+    <script src="../js/modules/export-settings.js"></script>
+    <script src="../js/modules/registry.js"></script>
+    <script src="../js/smoke-test.js"></script>
+    <script src="../ui/taskpane.js"></script>
+    <script src="../.debugTemp/wpsjsrpcsdk.js"></script>
+</body>
+</html>

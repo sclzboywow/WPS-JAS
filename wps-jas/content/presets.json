@@ -1,0 +1,80 @@
+{
+  "punctuation": {
+    "formal": {
+      "label": "中文正式文档",
+      "fullWidth": false,
+      "rules": [
+        { "find": ",", "replace": "，" },
+        { "find": ".", "replace": "。" },
+        { "find": ":", "replace": "：" },
+        { "find": ";", "replace": "；" },
+        { "find": "?", "replace": "？" },
+        { "find": "!", "replace": "！" },
+        { "find": "(", "replace": "（" },
+        { "find": ")", "replace": "）" }
+      ]
+    },
+    "resume": {
+      "label": "简历",
+      "fullWidth": false,
+      "rules": [
+        { "find": "，", "replace": "," },
+        { "find": "。", "replace": "." },
+        { "find": "：", "replace": ":" }
+      ]
+    },
+    "contract": {
+      "label": "合同",
+      "fullWidth": false,
+      "rules": [
+        { "find": ",", "replace": "，" },
+        { "find": ".", "replace": "。" },
+        { "find": ":", "replace": "：" }
+      ]
+    }
+  },
+  "layout": {
+    "formal": {
+      "label": "正式文档",
+      "marginTop": 72,
+      "marginBottom": 72,
+      "marginLeft": 90,
+      "marginRight": 90,
+      "lineSpacing": 18,
+      "lineSpacingRule": 0,
+      "firstLineIndent": 24,
+      "spaceBefore": 0,
+      "spaceAfter": 0,
+      "fontName": "宋体",
+      "fontSize": 12
+    },
+    "official": {
+      "label": "公文 22行28字",
+      "marginTop": 104.9,
+      "marginBottom": 99.2,
+      "marginLeft": 79.4,
+      "marginRight": 73.7,
+      "lineSpacing": 28.95,
+      "lineSpacingRule": 0,
+      "firstLineIndent": 32,
+      "spaceBefore": 0,
+      "spaceAfter": 0,
+      "fontName": "仿宋",
+      "fontSize": 16
+    },
+    "default": {
+      "label": "恢复默认",
+      "marginTop": 72,
+      "marginBottom": 72,
+      "marginLeft": 90,
+      "marginRight": 90,
+      "lineSpacing": 12,
+      "lineSpacingRule": 0,
+      "firstLineIndent": 0,
+      "spaceBefore": 0,
+      "spaceAfter": 0,
+      "fontName": "宋体",
+      "fontSize": 12
+    }
+  }
+}

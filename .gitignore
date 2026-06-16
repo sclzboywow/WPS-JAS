@@ -1,0 +1,6 @@
+wps-jas/node_modules/
+wps-jas/wps-addon-build/
+wps-jas/wps-addon-publish/
+wps-jas/.debugTemp/
+*.log
+.DS_Store
